@@ -1,0 +1,192 @@
+.portfolioInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 150px;
+}
+
+.portfolioInfo > h2 {
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+.portfolioInfo > p {
+    font-size: 18px;
+}
+
+.projects {
+    background-color: var(--primary-light);
+    padding: 30px;
+}
+
+.projectsBackground {
+    border: var(--secondary) 2px solid;
+    height: 100%;
+    border-radius: 30px;
+    position: relative;
+}
+
+.projectsBackground::before {    
+    content: "";
+    background-image: url("/images/portfolioBackground.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    opacity: 0.2;
+    background-position: 50%;
+}
+
+.projectsBackground > h3 {
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+.projectsContainer {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project {
+    border: var(--secondary) 2px solid;
+    border-radius: 30px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 420px;
+    background-color: var(--primary-light);
+}
+
+.projectLink {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    overflow: hidden;
+    position: relative;
+    text-decoration: none;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.projectLink > img {
+    width: 400px;
+    height: 250px;
+    filter: grayscale(100%) invert(10%) sepia(10%) saturate(350%) hue-rotate(351deg) brightness(105%) contrast(95%);
+    object-fit: cover;
+    object-position: center top;
+    transition: object-position 8s;
+    border: var(--secondary) 2px solid;
+    border-radius: 25px;
+}
+
+.projectLink > img:hover, .projectLink > img:focus {
+    object-position: center bottom;    
+    filter: none;
+}
+
+.projectLinkInfo {
+    width: 400px;
+    padding-bottom: 20px;
+}
+
+.projectLinkInfo > h5 {
+    text-decoration: underline;
+}
+
+.projectLinkInfo > h5:hover {
+    transform: scale(.98);
+    transition: .2s;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+@media screen and (max-width: 900px) {
+    .portfolioInfo {
+        padding: 50px 50px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .portfolioInfo {
+        padding: 30px 30px;
+    }
+
+    .project {
+        border-radius: 20px;
+        width: 350px;
+    }     
+
+    .projectLinkInfo {
+        width: 340px;
+    }
+
+    .projectLink > img {
+        width: 340px;
+        height: 200px;
+        filter: grayscale(100%) invert(10%) sepia(10%) saturate(350%) hue-rotate(351deg) brightness(105%) contrast(95%);
+        border-radius: 15px;
+    }
+
+    .projectLink > img:hover, .projectLink > img:focus {
+        object-position: center top;    
+        filter: none;
+    } 
+
+    .projects {
+        padding: 20px 20px;
+    }
+
+    .projectsBackground {
+        border-radius: 25px;
+    }
+}
+
+@media screen and (max-width: 440px) {
+    .portfolioInfo {
+        padding: 30px 20px;
+    }
+
+    .project {
+        width: 300px;
+    }     
+
+    .projectLinkInfo {
+        width: 290px;
+    }
+
+    .projectLink > img {
+        width: 290px;
+    }
+
+    .projects {
+        padding: 10px 10px;
+    }
+}
+
+@media screen and (max-width: 370px) {
+    .project {
+        width: 250px;
+    }     
+
+    .projectLinkInfo {
+        width: 240px;
+    }
+
+    .projectLink > img {
+        width: 240px;
+    }
+}

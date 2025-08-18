@@ -1,0 +1,174 @@
+.intro {
+    background-color: var(--primary-light);
+    padding: 30px;
+}
+
+.intro > div::before {    
+    content: "";
+    background-image: url("/images/portfolioBackground.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    opacity: 0.1;
+    background-position: 50%;
+}
+
+.intro > div {
+    padding: 50px 40px;
+    border: var(--secondary) 2px solid;
+    border-radius: 30px;
+    position: relative;
+}
+
+.intro h2 {
+    color: var(--white);
+}
+
+.about {
+    padding: 30px 200px;
+}
+
+.imgContainer {
+    float: left;
+    padding-right: 50px;
+}
+
+.about img {
+    width: 400px;
+}
+
+.resumeBtn {
+    background-color: var(--secondary);
+    color: var(--primary);
+    padding: 15px 30px;
+    border-radius: 30px;
+    box-shadow: 0 0 5px 0px rgba(0,0,0,.15);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.resumeBtn:hover, .resumeBtn:focus {
+    transform: scale(.98);
+    transition: .2s;
+}
+
+.textContainer {
+    margin-bottom: 40px;
+}
+
+.connect {
+    padding: 30px 100px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--secondary);
+    border-radius: 30px;
+    margin: 30px 200px 50px;
+    position: relative;
+}
+
+.connect::before {
+    content: "";
+    background-image: url("/images/aboutBackground.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    bottom: 0px;
+    left: 0px;
+    opacity: 0.05;
+    background-position: 90%;
+    z-index: 1;
+}
+
+h3 {
+    color: var(--primary-light);
+    z-index: 3;
+}
+
+.iconsContainer {
+    display: flex;
+    gap: 10px;
+}
+
+.iconsContainer > a {
+    cursor: pointer;
+    text-decoration: none;
+    z-index: 3;
+}
+
+.iconsContainer > a > img {
+    width: 60px;
+}
+
+.iconsContainer > a:hover, .iconsContainer > a:focus {
+    transform: scale(.98);
+    transition: .2s;
+}
+
+@media screen and (max-width: 1075px) {
+    .about {
+        padding: 30px 100px;
+    }
+
+    .connect {
+        margin: 30px 100px 50px;
+    }
+
+    .imgContainer {
+        padding-right: 30px;
+    }
+}
+
+@media screen and (max-width: 870px) {
+    .about {
+        padding: 30px 50px;
+    }
+
+    .connect {
+        margin: 30px 50px 50px;
+    }
+
+    .about img {
+        width: 300px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .about {
+        padding: 30px 20px;
+    }
+
+    .connect {
+        padding: 30px 20px 50px;
+        margin: 30px 20px 50px;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .imgContainer {
+        float: none;
+        padding-right: 0;
+    }
+
+    .textContainer {
+        margin-top: -30px;
+    }
+    
+    .intro {
+        padding: 10px;
+    }
+
+    .intro > div {
+        padding: 20px 20px;
+        border-radius: 25px;
+    }
+}
