@@ -82,7 +82,7 @@ a {
 }
 
 .reflection {
-    padding: 50px 100px;
+    padding: 50px 100px 100px;
 }
 
 .reflection h3 {
@@ -128,12 +128,31 @@ a {
     object-position: center bottom;
 }
 
+.contributions {
+    padding-bottom: 30px;
+}
+
+.githubBtn {
+    text-decoration: none;
+    background-color: var(--secondary);
+    color: var(--primary);
+    padding: 15px 20px;
+    border-radius: 50px;
+    box-shadow: 0 0 5px 2px rgba(0,0,0,.1);
+    font-size: 16px;
+}
+
+.githubBtn:hover, .githubBtn:focus {
+    font-size: 15.8px;
+    transition: .2s;
+}
+
 @media screen and (max-width: 900px) {
     .description {
         padding: 50px 50px;
     }
     .reflection {
-        padding: 50px 50px;
+        padding: 50px 50px 80px;
     }
 }
 
@@ -187,13 +206,17 @@ a {
     }
 
     .reflection {
-        padding: 30px 30px;
+        padding: 30px 30px 70px;
     }
 }
 
 @media screen and (max-width: 440px) {
-    .description, .reflection  {
+    .description {
         padding: 30px 20px;
+    }
+
+    .reflection {
+        padding: 30px 20px 60px;
     }
 
     .project {
@@ -215,8 +238,12 @@ a {
 }
 
 @media screen and (max-width: 370px) {
-    .description, .reflection  {
+    .description {
         padding: 20px 20px;
+    }
+
+    .reflection  {
+        padding: 20px 20px 50px;
     }
 
     .project {

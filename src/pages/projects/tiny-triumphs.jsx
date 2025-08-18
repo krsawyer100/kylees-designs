@@ -114,6 +114,7 @@ export default function TinyTriumphs() {
                             <li>Created mobile-first, theme-customizable UI with care-focused language</li>
                         </ul>
                     </div>
+                    <a href="https://github.com/krsawyer100/Tiny-Triumphs-Application.git" target="_BLANK" className={styles.githubBtn}>View the Github Repository</a>
                 </section>
             </main>
             <Footer />

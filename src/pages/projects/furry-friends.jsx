@@ -115,7 +115,7 @@ export default function FurryFriends() {
                         <h3>Reflections</h3>
                         <p>Building this app gave me hands-on experience with REST API integration, data modeling in MySQL, and templating dynamic views with Handlebars. It reinforced the importance of designing for real users — especially in emotionally charged experiences like pet adoption — and how to create layouts that are supportive, inviting, and functional.</p>
                     </div>
-                    <div>
+                    <div className={styles.contributions}>
                         <h4>Key Contributions:</h4>
                         <ul>
                             <li>Designed and developed front-end using Handlebars.js with custom CSS</li>
@@ -125,6 +125,7 @@ export default function FurryFriends() {
                             <li>Developed logic for favorite/unfavorite functionality with dynamic updates</li>
                         </ul>
                     </div>
+                    <a href="https://github.com/krsawyer100/furry-friends.git" target="_BLANK" className={styles.githubBtn}>View the Github Repository</a>
                 </section>
             </main>
             <Footer />
