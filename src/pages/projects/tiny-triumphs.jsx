@@ -105,7 +105,7 @@ export default function TinyTriumphs() {
                         <p>This project challenged me to consider how UX and accessibility intersect in everyday experiences. Designing for people with fluctuating capacities reinforced the need for adaptable systems and user-defined pacing.</p>
                         <p>I also grew significantly in building custom accessibility toggles, refining component libraries, and designing for edge cases in mental health–driven workflows.</p>
                     </div>
-                    <div>
+                    <div className={styles.contributions}>
                         <h4>Key Contributions:</h4>
                         <ul>
                             <li>Designed and developed full app UI using Next.js + CSS modules</li>
